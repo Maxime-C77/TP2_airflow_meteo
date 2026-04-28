@@ -1,0 +1,122 @@
+{"timestamp":"2026-04-28T10:34:03.044265Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-04-28T10:34:03.047747Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/tp_airflow_meteo.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-04-28T10:34:03.063601Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"UserWarning","filename":"/opt/airflow/dags/tp_airflow_meteo.py","lineno":8,"logger":"py.warnings"}
+{"timestamp":"2026-04-28T10:34:03.095907Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.096790Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.097377Z","level":"info","event":"Current task name:afficher_apercu_donnees","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.097726Z","level":"info","event":"Dag name:tp2_ingestion_meteo_open_meteo","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.118264Z","level":"info","event":"============================================================","logger":"root","filename":"tp_airflow_meteo.py","lineno":173}
+{"timestamp":"2026-04-28T10:34:03.118513Z","level":"info","event":"APERÇU DES DONNÉES MÉTÉO PRÉPARÉES","logger":"root","filename":"tp_airflow_meteo.py","lineno":174}
+{"timestamp":"2026-04-28T10:34:03.118631Z","level":"info","event":"============================================================","logger":"root","filename":"tp_airflow_meteo.py","lineno":175}
+{"timestamp":"2026-04-28T10:34:03.118729Z","level":"info","event":"\n🏙  Ville        : Lyon","logger":"root","filename":"tp_airflow_meteo.py","lineno":178}
+{"timestamp":"2026-04-28T10:34:03.118968Z","level":"info","event":"   Horodatage   : 2026-04-28T00:00","logger":"root","filename":"tp_airflow_meteo.py","lineno":179}
+{"timestamp":"2026-04-28T10:34:03.119118Z","level":"info","event":"   Température  : 17.6 °C","logger":"root","filename":"tp_airflow_meteo.py","lineno":180}
+{"timestamp":"2026-04-28T10:34:03.119228Z","level":"info","event":"   Humidité     : 57 %","logger":"root","filename":"tp_airflow_meteo.py","lineno":181}
+{"timestamp":"2026-04-28T10:34:03.119329Z","level":"info","event":"   Précip.      : 0.0 mm","logger":"root","filename":"tp_airflow_meteo.py","lineno":182}
+{"timestamp":"2026-04-28T10:34:03.119427Z","level":"info","event":"   Vent         : 3.3 km/h","logger":"root","filename":"tp_airflow_meteo.py","lineno":183}
+{"timestamp":"2026-04-28T10:34:03.119561Z","level":"info","event":"   Météo        : Partiellement nuageux","logger":"root","filename":"tp_airflow_meteo.py","lineno":184}
+{"timestamp":"2026-04-28T10:34:03.119673Z","level":"info","event":"   Source       : Open-Meteo","logger":"root","filename":"tp_airflow_meteo.py","lineno":185}
+{"timestamp":"2026-04-28T10:34:03.119790Z","level":"info","event":"   Traité le    : 2026-04-28T10:34:01.923677","logger":"root","filename":"tp_airflow_meteo.py","lineno":186}
+{"timestamp":"2026-04-28T10:34:03.119916Z","level":"info","event":"----------------------------------------","logger":"root","filename":"tp_airflow_meteo.py","lineno":187}
+{"timestamp":"2026-04-28T10:34:03.120019Z","level":"info","event":"\n🏙  Ville        : Lille","logger":"root","filename":"tp_airflow_meteo.py","lineno":178}
+{"timestamp":"2026-04-28T10:34:03.120123Z","level":"info","event":"   Horodatage   : 2026-04-28T00:00","logger":"root","filename":"tp_airflow_meteo.py","lineno":179}
+{"timestamp":"2026-04-28T10:34:03.120222Z","level":"info","event":"   Température  : 12.0 °C","logger":"root","filename":"tp_airflow_meteo.py","lineno":180}
+{"timestamp":"2026-04-28T10:34:03.120329Z","level":"info","event":"   Humidité     : 58 %","logger":"root","filename":"tp_airflow_meteo.py","lineno":181}
+{"timestamp":"2026-04-28T10:34:03.120436Z","level":"info","event":"   Précip.      : 0.0 mm","logger":"root","filename":"tp_airflow_meteo.py","lineno":182}
+{"timestamp":"2026-04-28T10:34:03.120545Z","level":"info","event":"   Vent         : 9.4 km/h","logger":"root","filename":"tp_airflow_meteo.py","lineno":183}
+{"timestamp":"2026-04-28T10:34:03.120662Z","level":"info","event":"   Météo        : Partiellement nuageux","logger":"root","filename":"tp_airflow_meteo.py","lineno":184}
+{"timestamp":"2026-04-28T10:34:03.120769Z","level":"info","event":"   Source       : Open-Meteo","logger":"root","filename":"tp_airflow_meteo.py","lineno":185}
+{"timestamp":"2026-04-28T10:34:03.120861Z","level":"info","event":"   Traité le    : 2026-04-28T10:34:01.923909","logger":"root","filename":"tp_airflow_meteo.py","lineno":186}
+{"timestamp":"2026-04-28T10:34:03.120951Z","level":"info","event":"----------------------------------------","logger":"root","filename":"tp_airflow_meteo.py","lineno":187}
+{"timestamp":"2026-04-28T10:34:03.121042Z","level":"info","event":"\n🏙  Ville        : Paris","logger":"root","filename":"tp_airflow_meteo.py","lineno":178}
+{"timestamp":"2026-04-28T10:34:03.121148Z","level":"info","event":"   Horodatage   : 2026-04-28T00:00","logger":"root","filename":"tp_airflow_meteo.py","lineno":179}
+{"timestamp":"2026-04-28T10:34:03.121248Z","level":"info","event":"   Température  : 16.0 °C","logger":"root","filename":"tp_airflow_meteo.py","lineno":180}
+{"timestamp":"2026-04-28T10:34:03.121345Z","level":"info","event":"   Humidité     : 42 %","logger":"root","filename":"tp_airflow_meteo.py","lineno":181}
+{"timestamp":"2026-04-28T10:34:03.121451Z","level":"info","event":"   Précip.      : 0.0 mm","logger":"root","filename":"tp_airflow_meteo.py","lineno":182}
+{"timestamp":"2026-04-28T10:34:03.121593Z","level":"info","event":"   Vent         : 10.2 km/h","logger":"root","filename":"tp_airflow_meteo.py","lineno":183}
+{"timestamp":"2026-04-28T10:34:03.121709Z","level":"info","event":"   Météo        : Partiellement nuageux","logger":"root","filename":"tp_airflow_meteo.py","lineno":184}
+{"timestamp":"2026-04-28T10:34:03.121810Z","level":"info","event":"   Source       : Open-Meteo","logger":"root","filename":"tp_airflow_meteo.py","lineno":185}
+{"timestamp":"2026-04-28T10:34:03.121905Z","level":"info","event":"   Traité le    : 2026-04-28T10:34:01.924116","logger":"root","filename":"tp_airflow_meteo.py","lineno":186}
+{"timestamp":"2026-04-28T10:34:03.122002Z","level":"info","event":"----------------------------------------","logger":"root","filename":"tp_airflow_meteo.py","lineno":187}
+{"timestamp":"2026-04-28T10:34:03.122095Z","level":"info","event":"\n🏙  Ville        : Bordeaux","logger":"root","filename":"tp_airflow_meteo.py","lineno":178}
+{"timestamp":"2026-04-28T10:34:03.122197Z","level":"info","event":"   Horodatage   : 2026-04-28T00:00","logger":"root","filename":"tp_airflow_meteo.py","lineno":179}
+{"timestamp":"2026-04-28T10:34:03.122300Z","level":"info","event":"   Température  : 17.5 °C","logger":"root","filename":"tp_airflow_meteo.py","lineno":180}
+{"timestamp":"2026-04-28T10:34:03.122397Z","level":"info","event":"   Humidité     : 61 %","logger":"root","filename":"tp_airflow_meteo.py","lineno":181}
+{"timestamp":"2026-04-28T10:34:03.122487Z","level":"info","event":"   Précip.      : 0.0 mm","logger":"root","filename":"tp_airflow_meteo.py","lineno":182}
+{"timestamp":"2026-04-28T10:34:03.122583Z","level":"info","event":"   Vent         : 6.3 km/h","logger":"root","filename":"tp_airflow_meteo.py","lineno":183}
+{"timestamp":"2026-04-28T10:34:03.122703Z","level":"info","event":"   Météo        : Partiellement nuageux","logger":"root","filename":"tp_airflow_meteo.py","lineno":184}
+{"timestamp":"2026-04-28T10:34:03.122836Z","level":"info","event":"   Source       : Open-Meteo","logger":"root","filename":"tp_airflow_meteo.py","lineno":185}
+{"timestamp":"2026-04-28T10:34:03.122942Z","level":"info","event":"   Traité le    : 2026-04-28T10:34:01.924395","logger":"root","filename":"tp_airflow_meteo.py","lineno":186}
+{"timestamp":"2026-04-28T10:34:03.123040Z","level":"info","event":"----------------------------------------","logger":"root","filename":"tp_airflow_meteo.py","lineno":187}
+{"timestamp":"2026-04-28T10:34:03.123174Z","level":"info","event":"\n🏙  Ville        : Marseille","logger":"root","filename":"tp_airflow_meteo.py","lineno":178}
+{"timestamp":"2026-04-28T10:34:03.123301Z","level":"info","event":"   Horodatage   : 2026-04-28T00:00","logger":"root","filename":"tp_airflow_meteo.py","lineno":179}
+{"timestamp":"2026-04-28T10:34:03.123402Z","level":"info","event":"   Température  : 17.0 °C","logger":"root","filename":"tp_airflow_meteo.py","lineno":180}
+{"timestamp":"2026-04-28T10:34:03.123500Z","level":"info","event":"   Humidité     : 82 %","logger":"root","filename":"tp_airflow_meteo.py","lineno":181}
+{"timestamp":"2026-04-28T10:34:03.123646Z","level":"info","event":"   Précip.      : 0.0 mm","logger":"root","filename":"tp_airflow_meteo.py","lineno":182}
+{"timestamp":"2026-04-28T10:34:03.123755Z","level":"info","event":"   Vent         : 5.5 km/h","logger":"root","filename":"tp_airflow_meteo.py","lineno":183}
+{"timestamp":"2026-04-28T10:34:03.123854Z","level":"info","event":"   Météo        : Ciel dégagé","logger":"root","filename":"tp_airflow_meteo.py","lineno":184}
+{"timestamp":"2026-04-28T10:34:03.137672Z","level":"info","event":"[","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.137978Z","level":"info","event":"  {","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.138290Z","level":"info","event":"    \"ville\": \"Lyon\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.138771Z","level":"info","event":"    \"source\": \"Open-Meteo\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.139084Z","level":"info","event":"    \"vent_kmh\": 3.3,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.139363Z","level":"info","event":"    \"traite_le\": \"2026-04-28T10:34:01.923677\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.139714Z","level":"info","event":"    \"horodatage\": \"2026-04-28T00:00\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.140177Z","level":"info","event":"    \"humidite_pct\": 57,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.140469Z","level":"info","event":"    \"meteo_libelle\": \"Partiellement nuageux\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.140784Z","level":"info","event":"    \"temperature_c\": 17.6,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.141115Z","level":"info","event":"    \"precipitation_mm\": 0.0","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.141406Z","level":"info","event":"  },","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.141681Z","level":"info","event":"  {","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.141936Z","level":"info","event":"    \"ville\": \"Lille\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.142186Z","level":"info","event":"    \"source\": \"Open-Meteo\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.142489Z","level":"info","event":"    \"vent_kmh\": 9.4,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.142745Z","level":"info","event":"    \"traite_le\": \"2026-04-28T10:34:01.923909\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.143013Z","level":"info","event":"    \"horodatage\": \"2026-04-28T00:00\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.143307Z","level":"info","event":"    \"humidite_pct\": 58,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.143615Z","level":"info","event":"    \"meteo_libelle\": \"Partiellement nuageux\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.143927Z","level":"info","event":"    \"temperature_c\": 12.0,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.144331Z","level":"info","event":"    \"precipitation_mm\": 0.0","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.144608Z","level":"info","event":"  },","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.144899Z","level":"info","event":"  {","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.145167Z","level":"info","event":"    \"ville\": \"Paris\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.145470Z","level":"info","event":"    \"source\": \"Open-Meteo\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.145748Z","level":"info","event":"    \"vent_kmh\": 10.2,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.146022Z","level":"info","event":"    \"traite_le\": \"2026-04-28T10:34:01.924116\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.146328Z","level":"info","event":"    \"horodatage\": \"2026-04-28T00:00\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.146674Z","level":"info","event":"    \"humidite_pct\": 42,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.147001Z","level":"info","event":"    \"meteo_libelle\": \"Partiellement nuageux\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.147317Z","level":"info","event":"    \"temperature_c\": 16.0,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.147589Z","level":"info","event":"    \"precipitation_mm\": 0.0","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.147841Z","level":"info","event":"  },","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.148119Z","level":"info","event":"  {","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.148394Z","level":"info","event":"    \"ville\": \"Bordeaux\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.148668Z","level":"info","event":"    \"source\": \"Open-Meteo\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.148927Z","level":"info","event":"    \"vent_kmh\": 6.3,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.149186Z","level":"info","event":"    \"traite_le\": \"2026-04-28T10:34:01.924395\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.149455Z","level":"info","event":"    \"horodatage\": \"2026-04-28T00:00\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.149710Z","level":"info","event":"    \"humidite_pct\": 61,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.150005Z","level":"info","event":"    \"meteo_libelle\": \"Partiellement nuageux\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.150345Z","level":"info","event":"    \"temperature_c\": 17.5,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.150616Z","level":"info","event":"    \"precipitation_mm\": 0.0","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.150895Z","level":"info","event":"  },","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.151165Z","level":"info","event":"  {","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.151525Z","level":"info","event":"    \"ville\": \"Marseille\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.151830Z","level":"info","event":"    \"source\": \"Open-Meteo\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.152158Z","level":"info","event":"    \"vent_kmh\": 5.5,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.152536Z","level":"info","event":"    \"traite_le\": \"2026-04-28T10:34:01.924611\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.152817Z","level":"info","event":"    \"horodatage\": \"2026-04-28T00:00\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.153127Z","level":"info","event":"    \"humidite_pct\": 82,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.153401Z","level":"info","event":"    \"meteo_libelle\": \"Ciel dégagé\",","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.153676Z","level":"info","event":"    \"temperature_c\": 17.0,","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.153935Z","level":"info","event":"    \"precipitation_mm\": 0.0","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.154189Z","level":"info","event":"  }","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.154453Z","level":"info","event":"]","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.123951Z","level":"info","event":"   Source       : Open-Meteo","logger":"root","filename":"tp_airflow_meteo.py","lineno":185}
+{"timestamp":"2026-04-28T10:34:03.124490Z","level":"info","event":"   Traité le    : 2026-04-28T10:34:01.924611","logger":"root","filename":"tp_airflow_meteo.py","lineno":186}
+{"timestamp":"2026-04-28T10:34:03.124611Z","level":"info","event":"----------------------------------------","logger":"root","filename":"tp_airflow_meteo.py","lineno":187}
+{"timestamp":"2026-04-28T10:34:03.124713Z","level":"info","event":"\n✅ 5 enregistrements prêts pour la tâche cible.","logger":"root","filename":"tp_airflow_meteo.py","lineno":189}
+{"timestamp":"2026-04-28T10:34:03.124993Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":229}
+{"timestamp":"2026-04-28T10:34:03.184830Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.185163Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-04-28T10:34:03.185632Z","level":"info","event":"Task operator:<Task(PythonOperator): afficher_apercu_donnees>","logger":"task.stdout"}
